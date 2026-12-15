@@ -2,6 +2,12 @@
 
 Date: 14 December 2026. Repository: `D:\WORK\nextchem\Nexchem`. Baseline: `3be0f9996369713703c0c003087f82145502c243` (`added the name`).
 
+## Brochure update requested (15 December 2026)
+
+The owner subsequently requested that the linked brochure also be updated. The two-page PDF now uses the approved NexChem logo and current name, website/contact links, an independently decoded QR for `https://nexchem.pk/`, and the four previously approved branded adhesive illustrations. Lahore Chemical House's separate vector logo/name, the printed phone numbers and addresses, and all product/technical text remain intact. A small note identifies packaging images as illustrations. The original unverified 2010 founding-date attribution was removed from the current brand introduction rather than attributed to NexChem.
+
+The obsolete email references were replaced with the verified website contact page, without inventing a mailbox. Legacy text operators, logo paths, QR image and an entire off-page old brochure layout were removed natively; pages were not rasterized. Original design attribution remains in PDF metadata, while the document title, subject and keywords identify NexChem. Both Poppler-rendered pages passed visual review, including original lab text and cover lettering. Independent comparison preserved all 185 unchanged text spans with exact text, styling and coordinates; the LCH logo and every pixel outside authorized edit regions are identical to the original. Old QR/screenshot resources are absent and all five PDF links use approved destinations. The public filename/URL remains unchanged for existing links. Website links now say “Download Brochure” / “Read company brochure,” and PDFs use `Cache-Control: no-cache` to support updated content at stable URLs. Earlier historical-brochure exceptions below describe the original 14 December phase and are superseded by this update.
+
 ## Publication authorized (15 December 2026)
 
 The owner subsequently requested that the live website be updated and explicitly requested use of its connected GitHub repository. Hostinger's deployment dashboard confirms `IQXIntelligenceQuotient/Nexchem`, branch `main`, with `3be0f999` as the previous completed release. Automatic deployment was off, so this release is prepared for a normal GitHub push followed by an explicit Hostinger redeploy. Earlier statements below that work was local/uncommitted describe the 14 December implementation phase.

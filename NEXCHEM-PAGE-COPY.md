@@ -2,7 +2,7 @@
 
 Current main-content copy extracted from the six priority HTML pages on 14 December 2026, in source order. Titles and descriptions match the HTML. Shared headers and footers, image alt text, scripts and runtime dialog scaffolding are excluded; form control labels are included. The HTML remains the implementation source.
 
-New profile links use #panel-nexchem. The existing #panel-isl alias remains for old inbound links. The brochure is explicitly labelled historical; its original ISL-LCH filename is retained to preserve existing links and document provenance. It requires an approved rebranded replacement before it can be presented as a current brochure.
+New profile links use #panel-nexchem. The existing #panel-isl alias remains for old inbound links. The brochure now uses NexChem branding and the current website/contact links. Its original ISL-LCH filename is retained to preserve existing public links; the two-page document was updated following the owner’s request on 15 December 2026.
 
 ## index.html
 
@@ -256,7 +256,7 @@ About NexChem
 
 ### NexChem and Lahore Chemical House
 
-Explore NexChem’s industrial chemical supply profile and the separate Lahore Chemical House profile. The historical brochure remains available for reference.
+Explore NexChem’s industrial chemical supply profile and the separate Lahore Chemical House profile. View the company brochure for product and contact information.
 
 ### NexChem
 
@@ -272,7 +272,7 @@ NexChem supplies industrial solvents, lubricants and adhesives. Ask about docume
 
 - [Explore products](Industrial-Solvents.html)
 
-- [Read historical brochure](assets/img/ISL-LCH%20Brochure.pdf)
+- [Read company brochure](assets/img/ISL-LCH%20Brochure.pdf)
 
 ### Lahore Chemical House (LCH)
 
@@ -288,7 +288,7 @@ LCH is NexChem’s sister company. Contact NexChem about lubricant and distribut
 
 - [View lubricants](Industrial-Lubricants.html)
 
-- [Read historical brochure](assets/img/ISL-LCH%20Brochure.pdf)
+- [Read company brochure](assets/img/ISL-LCH%20Brochure.pdf)
 
 ### Trusted Quality
 
