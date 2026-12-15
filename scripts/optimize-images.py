@@ -17,7 +17,7 @@ for source in sources:
     text = source.read_text(encoding="utf-8-sig")
     for path in re.findall(r"(?:assets/img/|\.\./img/)([^\"')<>]+?\.(?:png|jpe?g|webp))", text, re.I):
         image = root / "assets/img" / unquote(path)
-        if image.is_file() and "optimized" not in image.parts:
+        if image.is_file() and "optimized" not in image.parts and "branded-products" not in image.parts:
             references.add(image)
 
 destination = root / "assets/img/optimized"

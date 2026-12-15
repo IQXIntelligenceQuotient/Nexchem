@@ -1,13 +1,13 @@
 {
-  "name": "Nexchem",
-  "short_name": "Nexchem",
+  "name": "NexChem",
+  "short_name": "NexChem",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#061b49",
   "icons": [
     {
-      "src": "/assets/img/favicon.png",
+      "src": "/assets/img/optimized/favicons-bdda827057.webp",
       "sizes": "64x64",
       "type": "image/webp"
     }

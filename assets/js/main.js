@@ -236,7 +236,7 @@
 
         /* ======= CurrentYear ======= */
         var currentYear = new Date().getFullYear();
-        $('#currentYear').append(currentYear);
+        $('#currentYear').text(currentYear);
 
         /* ======= WOW Active ======= */
         new WOW().init();

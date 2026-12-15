@@ -9,6 +9,9 @@ from PIL import Image, ImageOps
 
 root = Path(__file__).resolve().parent.parent
 manifest = json.loads((root / 'scripts/image-map.json').read_text())
+product_manifest = json.loads((root / 'scripts/product-image-generation.json').read_text(encoding='utf-8'))
+branded_sources = {source: asset['new'] for asset in product_manifest['assets']
+                   for source in [asset['source'], *asset.get('alternatives', [])]}
 
 @cache
 def variant(original, width, quality=70):
@@ -31,6 +34,13 @@ targets = {
     'Industrial solvent processing equipment': ('assets/img/dl-slider-3.jpg', [480, 900, 1200], '(max-width: 767px) calc(100vw - 40px), 44vw'),
     'Chemical handling and industrial adhesive illustration': ('assets/img/dl-slider-4.jpg', [480, 900, 1200], '(max-width: 767px) calc(100vw - 40px), 44vw'),
 }
+branded_alts = {
+    'Containers of butyl acetate': 'Illustrative NexChem-branded packaging for butyl acetate',
+    'Blue white oil drum': 'NexChem industrial white oil drum illustration',
+    'Premium UV adhesive container': 'NexChem Premium UV Adhesive container illustration',
+}
+targets = {branded_alts.get(alt, alt): (branded_sources.get(original, original), widths, sizes)
+           for alt, (original, widths, sizes) in targets.items()}
 for page in root.glob('*.html'):
     text = page.read_text(encoding='utf-8')
     text = re.sub(r'<picture data-mobile-image>\s*<source[^>]*>(<img\b[^>]*>)</picture>', r'\1', text)
@@ -39,12 +49,12 @@ for page in root.glob('*.html'):
         alt = re.search(r'alt="([^"]*)"', tag)
         mobile_original = None
         if page.name == 'index.html':
-            if alt and alt[1] == 'Illustration of industrial lubricant drums':
-                mobile_original = 'assets/img/hero-industrial-lubricant-drums.webp'
+            if alt and alt[1] in ('Illustration of industrial lubricant drums', 'Illustration of NexChem-branded industrial lubricant drums'):
+                mobile_original = branded_sources.get('assets/img/hero-industrial-lubricant-drums.webp', 'assets/img/hero-industrial-lubricant-drums.webp')
             elif 'about-bg-1' in tag:
                 mobile_original = 'assets/img/about-bg-1.png'
         if mobile_original:
-            mobile, _ = variant(mobile_original, 420, 55)
+            mobile, _ = variant(mobile_original, 420, 70 if 'branded-products' in mobile_original else 55)
             return '<picture data-mobile-image><source media="(max-width: 767px)" srcset="' + mobile + '">' + tag + '</picture>'
         if not alt or alt[1] not in targets:
             return tag
@@ -65,10 +75,10 @@ for page in root.glob('*.html'):
         return tag
     updated = re.sub(r'<img\b[^>]*>', update, text)
     if page.name == 'index.html':
-        mobile, _ = variant('assets/img/hero-industrial-lubricant-drums.webp', 420, 55)
+        mobile, _ = variant(branded_sources.get('assets/img/hero-industrial-lubricant-drums.webp', 'assets/img/hero-industrial-lubricant-drums.webp'), 420, 70)
         # Preload the matching source only: avoid downloading both mobile and desktop hero files.
         updated = re.sub(r'[ \t]*<link rel="preload"[^>]*as="image"[^>]*>', '', updated)
-        desktop = manifest['assets/img/hero-industrial-lubricant-drums.webp']
+        desktop = branded_sources.get('assets/img/hero-industrial-lubricant-drums.webp', manifest['assets/img/hero-industrial-lubricant-drums.webp'])
         preload = f'<link rel="preload" as="image" href="{mobile}" media="(max-width: 767px)" fetchpriority="high">\n<link rel="preload" as="image" href="{desktop}" media="(min-width: 768px)" fetchpriority="high">'
         updated = updated.replace('</head>', preload + '\n</head>')
     if updated != text:

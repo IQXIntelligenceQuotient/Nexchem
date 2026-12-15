@@ -12,7 +12,14 @@
     const caption = dialog.querySelector('#solvent-caption');
     const mediaNote = dialog.querySelector('.solvent-media-note');
     const viewButtons = [...dialog.querySelectorAll('.solvent-views button')];
-    const imageRoot = 'assets/img/solvents/';
+    const previewImages = {
+        'solvent-drums': 'assets/img/branded-products/nexchem-solvent-drums-5fb9989442.webp',
+        'solvent-bottle': 'assets/img/branded-products/nexchem-solvent-bottle-3635e51218.webp',
+        'solvent-methyl-bottle': 'assets/img/branded-products/nexchem-solvent-methyl-bottle-b5a6e03382.webp',
+        'solvent-beaker': 'assets/img/branded-products/nexchem-solvent-beaker-21bfa3c334.webp',
+        'solvent-vial': 'assets/img/branded-products/nexchem-solvent-vial-4fa09f1836.webp',
+        'solvent-cylinder': 'assets/img/branded-products/nexchem-solvent-cylinder-d67d873645.webp',
+    };
     const packages = {
         'solvent-butyl-acetate': ['solvent-drums', 'Blue drums with amber sample bottles'],
         'solvent-methyl-acetate': ['solvent-methyl-bottle', 'White sample bottle with a silver label']
@@ -42,8 +49,8 @@
     function showView(index) {
         const packaging = packages[activeProduct.id] || ['solvent-bottle', 'White chemical sample bottle'];
         const [file, description] = [packaging, ...liquidViews][index];
-        preview.src = `${imageRoot}${file}.webp`;
-        preview.alt = description;
+        preview.src = previewImages[file];
+        preview.alt = 'NexChem-branded illustration: ' + description;
         caption.textContent = description;
         viewButtons.forEach((button, position) => button.setAttribute('aria-pressed', String(index === position)));
     }
@@ -54,8 +61,8 @@
         const showLiquidViews = entry.dataset.liquidPreview !== 'unavailable';
         viewButtons.slice(1).forEach(button => { button.hidden = !showLiquidViews; });
         mediaNote.textContent = showLiquidViews
-            ? 'The liquid views use the same clear stand-in across products. Ask Nexchem for actual appearance and packaging.'
-            : 'Packaging illustration only. Ask Nexchem for the exact grade and a representative sample.';
+            ? 'The liquid views use the same clear stand-in across products. Ask NexChem for actual appearance and packaging.'
+            : 'Packaging illustration only. Ask NexChem for the exact grade and a representative sample.';
         const details = entry.querySelector('.solvent-info').cloneNode(true);
         details.querySelector('h3').id = 'solvent-dialog-title';
         copy.replaceChildren(details);

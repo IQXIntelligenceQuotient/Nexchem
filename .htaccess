@@ -1,3 +1,11 @@
+# Keep old logo links usable after retiring the obsolete artwork.
+<IfModule mod_alias.c>
+    RedirectMatch 301 ^/assets/img/ISL\.png$ https://nexchem.pk/assets/img/optimized/logo-dark-bf59f9b151.webp
+    # Git deployments include maintenance sources; keep them off the public site.
+    RedirectMatch 404 ^/(?:scripts|\.better-design)(?:/|$)
+    RedirectMatch 404 ^/NEXCHEM-[^/]+\.md$
+</IfModule>
+
 # CSS/JS use content versions and optimized images/fonts use content hashes.
 <IfModule mod_headers.c>
     <FilesMatch "\.(?:css|js|webp|woff2|woff|ttf|svg|png|jpe?g|ico)$">

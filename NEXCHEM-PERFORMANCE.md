@@ -1,4 +1,4 @@
-# Nexchem performance improvements
+# NexChem performance improvements
 
 Existing static HTML, page layouts and conversion paths are retained. No React conversion.
 

@@ -1,0 +1,551 @@
+{
+  "brand": "NexChem",
+  "date": "2026-12-14",
+  "method": "Built-in image_gen.imagegen reference edits; final format and size conversion only.",
+  "logoReference": "assets/img/logo-dark.png",
+  "illustrative": true,
+  "assets": [
+    {
+      "slug": "homepage-lubricant-drums",
+      "source": "assets/img/hero-industrial-lubricant-drums.webp",
+      "generated_source": "C:\\Users\\hp\\.codex\\generated_images\\01a27501-aab2-7730-9d97-26786e2fa71e\\exec-430e4f41-b555-41c8-a379-d9619c5c3651.png",
+      "prompt": "Edit target image 1 (the three blue industrial drums in a warehouse). Image 2 is the approved NexChem logo insert. Preserve the portrait 4:5 composition, drum shapes, metallic blue material, warehouse, lighting, camera and quality. Add a realistic, prominent white manufacturer label to the front-facing side of each of the three drums, with the EXACT supplied logo centered on each label: outlined shield N plus the NEXCHEM wordmark in its existing colors and proportions. The center drum logo should be large and easily readable in a website hero at 400px width. This is illustrative NexChem packaging. Do not redraw or invent another logo, no new slogans, product specifications, hazard symbols, certification claims or extra words. Keep the containers otherwise unchanged. Finished premium industrial product mockup, sharp clean text, no floating watermark. Preserve opaque background, target1000x1250.",
+      "width": 900,
+      "height": 1125,
+      "new": "assets/img/branded-products/nexchem-homepage-lubricant-drums-a7d3c84cad.webp",
+      "bytes": 100036,
+      "sha256": "a7d3c84cadbd246294a383e1e9fac752338b955f86564856fbba378b07eab54b",
+      "postprocessing": "Aspect-preserving resampling/padding to HTML dimensions and WebP quality85 method6 only.",
+      "dimensions": [
+        900,
+        1125
+      ],
+      "alternatives": [
+        "assets/img/optimized/hero-industrial-lubricant-drums-727534b2b5.webp"
+      ]
+    },
+    {
+      "slug": "solvent-catalogue-hero",
+      "source": "assets/img/page-heroes/industrial-solvent-drums.webp",
+      "generated_source": "C:\\Users\\hp\\.codex\\generated_images\\01a27501-aab2-7730-9d97-26786e2fa71e\\exec-0550c9ee-01f1-469b-b34f-4358c9338016.png",
+      "prompt": "Precise product-mockup edit. Input1 is the edit target. Input2 is the approved NexChem logo insert. Preserve the existing portrait4:5 composition, container shapes, scene, camera, materials, lighting and product context. Make the approved shield-N and NEXCHEM wordmark clearly readable and faithfully match the supplied logo proportions, colours and typography, on realistic packaging labels following the container perspective. This remains an illustrative brand packaging mockup, not a documented manufactured pack. Do not add slogans, extra technical text, hazards, certifications, specifications, facts, watermarks, or redesign the logo. Opaque background. Keep the three blue steel drums and three amber sample bottles. Add prominent crisp white NexChem labels to all front-facing drums and bottles.",
+      "width": 1056,
+      "height": 1320,
+      "new": "assets/img/branded-products/nexchem-solvent-catalogue-hero-3d791e452e.webp",
+      "bytes": 117836,
+      "sha256": "3d791e452e7d232927dd7770592fad8f2b3e44995c91ebc2c2ca73ecab2467d9",
+      "postprocessing": "Aspect-preserving resampling/padding to HTML dimensions and WebP quality85 method6 only.",
+      "dimensions": [
+        1056,
+        1320
+      ],
+      "alternatives": [
+        "assets/img/optimized/industrial-solvent-drums-63a7df58a8.webp"
+      ]
+    },
+    {
+      "slug": "lubricant-catalogue-hero",
+      "source": "assets/img/page-heroes/industrial-lubricant-workshop.webp",
+      "generated_source": "C:\\Users\\hp\\.codex\\generated_images\\01a27501-aab2-7730-9d97-26786e2fa71e\\exec-75b7466e-f2d0-41fd-9120-d2d47076f6af.png",
+      "prompt": "Precise product-mockup edit. Input1 is the edit target. Input2 is the approved NexChem logo insert. Preserve the existing portrait4:5 composition, container shapes, scene, camera, materials, lighting and product context. Make the approved shield-N and NEXCHEM wordmark clearly readable and faithfully match the supplied logo proportions, colours and typography, on realistic packaging labels following the container perspective. This remains an illustrative brand packaging mockup, not a documented manufactured pack. Do not add slogans, extra technical text, hazards, certifications, specifications, facts, watermarks, or redesign the logo. Opaque background. Keep the large blue steel drum and the three rectangular silver canisters in the workshop. Add prominent white NexChem labels to the drum and the front-facing canisters.",
+      "width": 1056,
+      "height": 1320,
+      "new": "assets/img/branded-products/nexchem-lubricant-catalogue-hero-04bb86e9ef.webp",
+      "bytes": 97988,
+      "sha256": "04bb86e9ef3b596cec4bc1173fb380b97639913d915afac3572923e185a885d0",
+      "postprocessing": "Aspect-preserving resampling/padding to HTML dimensions and WebP quality85 method6 only.",
+      "dimensions": [
+        1056,
+        1320
+      ],
+      "alternatives": [
+        "assets/img/optimized/industrial-lubricant-workshop-ef182a572c.webp"
+      ]
+    },
+    {
+      "slug": "adhesive-catalogue-hero",
+      "source": "assets/img/page-heroes/industrial-adhesive-workstation.webp",
+      "generated_source": "C:\\Users\\hp\\.codex\\generated_images\\01a27501-aab2-7730-9d97-26786e2fa71e\\exec-e1a2010d-01ff-49ef-84ff-410eee0d37b0.png",
+      "prompt": "Precise product-mockup edit. Input1 is the edit target. Input2 is the approved NexChem logo insert. Preserve the existing portrait4:5 composition, container shapes, scene, camera, materials, lighting and product context. Make the approved shield-N and NEXCHEM wordmark clearly readable and faithfully match the supplied logo proportions, colours and typography, on realistic packaging labels following the container perspective. This remains an illustrative brand packaging mockup, not a documented manufactured pack. Do not add slogans, extra technical text, hazards, certifications, specifications, facts, watermarks, or redesign the logo. Opaque background. Keep the three silver adhesive tins with their white labels and the footwear sole material samples. Print the exact approved NexChem logo centered on each existing white label.",
+      "width": 1056,
+      "height": 1320,
+      "new": "assets/img/branded-products/nexchem-adhesive-catalogue-hero-f3b66eaf84.webp",
+      "bytes": 95342,
+      "sha256": "f3b66eaf8407f458ba3174b0495b504762a9786b75b1cb3ac615fb4ce87226c5",
+      "postprocessing": "Aspect-preserving resampling/padding to HTML dimensions and WebP quality85 method6 only.",
+      "dimensions": [
+        1056,
+        1320
+      ],
+      "alternatives": [
+        "assets/img/optimized/industrial-adhesive-workstation-f4547d0e26.webp"
+      ]
+    },
+    {
+      "slug": "industrial-white-oil",
+      "old": "assets/img/lubricants/industrial-white-oil.webp",
+      "generated_source": "C:\\Users\\hp\\.codex\\generated_images\\01a27502-2840-7833-aff2-baf339dbcaa5\\exec-dd3bc374-c1bb-4103-bad4-9c45acad61b7.png",
+      "prompt": "Use case: compositing. Asset type: illustrative industrial lubricant product catalogue mockup for NexChem. Image 1 is the edit target; image 2 is the approved logo to insert faithfully, not redesign. Preserve the target's single container, exact container type, silhouette, ribs/lid details, colour and near-front three-quarter camera angle. Keep the complete container centered with generous margins in a portrait 4:5 composition. Upgrade lighting and finish to premium studio product photography on a quiet off-white seamless background, with a soft believable contact shadow. Replace the blank front label with a larger clean white rectangular label on the prominent front face. Reproduce the approved logo from image 2 accurately: original shield emblem, blue and charcoal lettering, exact NEXCHEM wordmark, no distorted/reimagined logo. Make the logo legible at a final web size of 400 by 500 pixels. Product identity is illustrative, not a technical specification. No slogans, certification seals, specifications, hazard pictograms, safety or medical claims, watermarks, extra props, extra containers, or extra branding. Preserve original packaging colour.\nSpecific target: glossy cobalt-blue ribbed steel drum with closed top, as in image 1. Optional small product name beneath logo, verbatim: Industrial White Oil. Keep blue metal colour and realistic ribbed drum geometry.",
+      "generated_dimensions": [
+        1122,
+        1402
+      ],
+      "new": "assets/img/branded-products/nexchem-industrial-white-oil-2f7c7f5cd2.webp",
+      "width": 400,
+      "height": 500,
+      "bytes": 11580,
+      "sha256": "2f7c7f5cd2a1638ce80d89bae1d83d3a19240c6972149acd27a56284558f0c68",
+      "original_sha256": "96874a59ed45a640898cccbc05d61e883058d681c9666254be3ef785d2fadac3",
+      "postprocessing": "Proportional LANCZOS fit to400x500; subpixel background-edge crop only; RGB WebP quality85 method6. No drawn or composited changes after image generation.",
+      "source": "assets/img/lubricants/industrial-white-oil.webp",
+      "category": "lubricant",
+      "dimensions": [
+        400,
+        500
+      ],
+      "alternatives": [
+        "assets/img/White Oil.jpg",
+        "assets/img/optimized/white-oil-5cb54b56c1.webp"
+      ]
+    },
+    {
+      "slug": "pharma-white-oil",
+      "old": "assets/img/lubricants/pharma-white-oil.webp",
+      "generated_source": "C:\\Users\\hp\\.codex\\generated_images\\01a27502-2840-7833-aff2-baf339dbcaa5\\exec-87a9abc0-dd49-47af-ad28-bb73a01bc632.png",
+      "prompt": "Use case: compositing. Asset type: illustrative industrial lubricant product catalogue mockup for NexChem. Image 1 is the edit target; image 2 is the approved logo to insert faithfully, not redesign. Preserve the target's single container, exact container type, silhouette, ribs/lid details, colour and near-front three-quarter camera angle. Keep the complete container centered with generous margins in a portrait 4:5 composition. Upgrade lighting and finish to premium studio product photography on a quiet off-white seamless background, with a soft believable contact shadow. Replace the blank front label with a larger clean white rectangular label on the prominent front face. Reproduce the approved logo from image 2 accurately: original shield emblem, blue and charcoal lettering, exact NEXCHEM wordmark, no distorted/reimagined logo. Make the logo legible at a final web size of 400 by 500 pixels. Product identity is illustrative, not a technical specification. No slogans, certification seals, specifications, hazard pictograms, safety or medical claims, watermarks, extra props, extra containers, or extra branding. Preserve original packaging colour.\nSpecific target: polished silver stainless-steel ribbed drum with distinctive clamped removable lid, as in image 1. Optional small product name beneath logo, verbatim: Pharma White Oil. Preserve bare silver metal and clamped-lid construction. Do not add pharmaceutical, medical or regulatory compliance claims.",
+      "generated_dimensions": [
+        1122,
+        1402
+      ],
+      "new": "assets/img/branded-products/nexchem-pharma-white-oil-1b4980f562.webp",
+      "width": 400,
+      "height": 500,
+      "bytes": 9250,
+      "sha256": "1b4980f562ef602faba33e4230f34b98eb5373c4a2e728621f40f004894bdcfb",
+      "original_sha256": "ffd288a22947985adcc76448ab90ef56ffadf3f57b21ec0b07e2eabfc0583121",
+      "postprocessing": "Proportional LANCZOS fit to400x500; subpixel background-edge crop only; RGB WebP quality85 method6. No drawn or composited changes after image generation.",
+      "source": "assets/img/lubricants/pharma-white-oil.webp",
+      "category": "lubricant",
+      "dimensions": [
+        400,
+        500
+      ],
+      "alternatives": []
+    },
+    {
+      "slug": "spindle-oil",
+      "old": "assets/img/lubricants/spindle-oil.webp",
+      "generated_source": "C:\\Users\\hp\\.codex\\generated_images\\01a27502-2840-7833-aff2-baf339dbcaa5\\exec-683dd05d-661c-485a-9412-3881478a12d9.png",
+      "prompt": "Use case: compositing. Asset type: illustrative industrial lubricant product catalogue mockup for NexChem. Image 1 is the edit target; image 2 is the approved logo to insert faithfully, not redesign. Preserve the target's single container, exact container type, silhouette, ribs/lid details, colour and near-front three-quarter camera angle. Keep the complete container centered with generous margins in a portrait 4:5 composition. Upgrade lighting and finish to premium studio product photography on a quiet off-white seamless background, with a soft believable contact shadow. Replace the blank front label with a larger clean white rectangular label on the prominent front face. Reproduce the approved logo from image 2 accurately: original shield emblem, blue and charcoal lettering, exact NEXCHEM wordmark, no distorted/reimagined logo. Make the logo legible at a final web size of 400 by 500 pixels. Product identity is illustrative, not a technical specification. No slogans, certification seals, specifications, hazard pictograms, safety or medical claims, watermarks, extra props, extra containers, or extra branding. Preserve original packaging colour.\nSpecific target: medium-blue tapered plastic industrial drum with broad screw-top rim and two white bungs on the lid, as in image 1. Preserve this plastic container rather than replacing it with a steel drum. Optional small product name beneath logo, verbatim: Spindle Oil.",
+      "generated_dimensions": [
+        1122,
+        1402
+      ],
+      "new": "assets/img/branded-products/nexchem-spindle-oil-bd3a0457e5.webp",
+      "width": 400,
+      "height": 500,
+      "bytes": 11980,
+      "sha256": "bd3a0457e5437c037887518b5d688ca5887a63e936bb7227fcebddfe293151ff",
+      "original_sha256": "f53e8aaf4a2aa38ed0cd4561c8f07bd4a17ae73a1fccdee2a655ece3213ca12c",
+      "postprocessing": "Proportional LANCZOS fit to400x500; subpixel background-edge crop only; RGB WebP quality85 method6. No drawn or composited changes after image generation.",
+      "source": "assets/img/lubricants/spindle-oil.webp",
+      "category": "lubricant",
+      "dimensions": [
+        400,
+        500
+      ],
+      "alternatives": []
+    },
+    {
+      "slug": "rubber-processing-oil",
+      "old": "assets/img/lubricants/rubber-processing-oil.webp",
+      "generated_source": "C:\\Users\\hp\\.codex\\generated_images\\01a27502-2840-7833-aff2-baf339dbcaa5\\exec-37ba20ee-f305-4d2d-8e82-2a1afc1154eb.png",
+      "prompt": "Use case: compositing. Asset type: illustrative industrial lubricant product catalogue mockup for NexChem. Image 1 is the edit target; image 2 is the approved logo to insert faithfully, not redesign. Preserve the target's single container, exact container type, silhouette, ribs/lid details, colour and near-front three-quarter camera angle. Keep the complete container centered with generous margins in a portrait 4:5 composition. Upgrade lighting and finish to premium studio product photography on a quiet off-white seamless background, with a soft believable contact shadow. Replace the blank front label with a larger clean white rectangular label on the prominent front face. Reproduce the approved logo from image 2 accurately: original shield emblem, blue and charcoal lettering, exact NEXCHEM wordmark, no distorted/reimagined logo. Make the logo legible at a final web size of 400 by 500 pixels. Product identity is illustrative, not a technical specification. No slogans, certification seals, specifications, hazard pictograms, safety or medical claims, watermarks, extra props, extra containers, or extra branding. Preserve original packaging colour.\nSpecific target: glossy dark navy-blue ribbed steel drum with a closed top and two metal bungs visible, as in image 1. Preserve the deep navy colour, two reinforcing ribs and closed-top construction. Optional small product name beneath logo, verbatim: Rubber Processing Oil.",
+      "generated_dimensions": [
+        1122,
+        1402
+      ],
+      "new": "assets/img/branded-products/nexchem-rubber-processing-oil-8b7306addb.webp",
+      "width": 400,
+      "height": 500,
+      "bytes": 11548,
+      "sha256": "8b7306addb94c3f038af8be862641716e770581ddefc3ad689445ab0aa80f1ae",
+      "original_sha256": "bb3bfd47efcc6624b57c7540078b96e39ca0bd3fa94c186c2008948cb7f7d600",
+      "postprocessing": "Proportional LANCZOS fit to400x500; subpixel background-edge crop only; RGB WebP quality85 method6. No drawn or composited changes after image generation.",
+      "source": "assets/img/lubricants/rubber-processing-oil.webp",
+      "category": "lubricant",
+      "dimensions": [
+        400,
+        500
+      ],
+      "alternatives": []
+    },
+    {
+      "slug": "silicone-oil",
+      "old": "assets/img/lubricants/silicone-oil.webp",
+      "generated_source": "C:\\Users\\hp\\.codex\\generated_images\\01a27502-2840-7833-aff2-baf339dbcaa5\\exec-0350092f-bf94-4532-929e-aa1e27f5dd54.png",
+      "prompt": "Use case: compositing. Asset type: illustrative industrial lubricant product catalogue mockup for NexChem. Image 1 is the edit target; image 2 is the approved logo to insert faithfully, not redesign. Preserve the target's single container, exact container type, silhouette, ribs/lid details, colour and near-front three-quarter camera angle. Keep the complete container centered with generous margins in a portrait 4:5 composition. Upgrade lighting and finish to premium studio product photography on a quiet off-white seamless background, with a soft believable contact shadow. Replace the blank front label with a larger clean white rectangular label on the prominent front face. Reproduce the approved logo from image 2 accurately: original shield emblem, blue and charcoal lettering, exact NEXCHEM wordmark, no distorted/reimagined logo. Make the logo legible at a final web size of 400 by 500 pixels. Product identity is illustrative, not a technical specification. No slogans, certification seals, specifications, hazard pictograms, safety or medical claims, watermarks, extra props, extra containers, or extra branding. Preserve original packaging colour.\nSpecific target: glossy medium azure-blue ribbed steel drum with closed top, as in image 1. Preserve its medium blue colour, two reinforcing ribs and simple metal drum construction. Optional small product name beneath logo, verbatim: Silicone Oil.",
+      "generated_dimensions": [
+        1122,
+        1402
+      ],
+      "new": "assets/img/branded-products/nexchem-silicone-oil-eb9b27d5a0.webp",
+      "width": 400,
+      "height": 500,
+      "bytes": 10792,
+      "sha256": "eb9b27d5a0e17b27ff7b7f3779b73480e8b267cee83f0a1ff3fee3eac683ed41",
+      "original_sha256": "e017d8197afac40e8b018b4b38c6644239adcd6d2837ab10b44b87b7e9d9fdf1",
+      "postprocessing": "Proportional LANCZOS fit to400x500; subpixel background-edge crop only; RGB WebP quality85 method6. No drawn or composited changes after image generation.",
+      "source": "assets/img/lubricants/silicone-oil.webp",
+      "category": "lubricant",
+      "dimensions": [
+        400,
+        500
+      ],
+      "alternatives": []
+    },
+    {
+      "slug": "solvent-oil",
+      "old": "assets/img/lubricants/solvent-oil.webp",
+      "generated_source": "C:\\Users\\hp\\.codex\\generated_images\\01a27502-2840-7833-aff2-baf339dbcaa5\\exec-20538c0e-d974-4b68-bf45-24650941cda2.png",
+      "prompt": "Use case: compositing. Asset type: illustrative industrial lubricant product catalogue mockup for NexChem. Image 1 is the edit target; image 2 is the approved logo to insert faithfully, not redesign. Preserve the target's single container, exact container type, silhouette, ribs/lid details, colour and near-front three-quarter camera angle. Keep the complete container centered with generous margins in a portrait 4:5 composition. Upgrade lighting and finish to premium studio product photography on a quiet off-white seamless background, with a soft believable contact shadow. Replace the blank front label with a larger clean white rectangular label on the prominent front face. Reproduce the approved logo from image 2 accurately: original shield emblem, blue and charcoal lettering, exact NEXCHEM wordmark, no distorted/reimagined logo. Make the logo legible at a final web size of 400 by 500 pixels. Product identity is illustrative, not a technical specification. No slogans, certification seals, specifications, hazard pictograms, safety or medical claims, watermarks, extra props, extra containers, or extra branding. Preserve original packaging colour.\nSpecific target: glossy black ribbed steel drum with closed top, as in image 1. Preserve the black metal colour, two reinforcing ribs and original container geometry. Optional small product name beneath logo, verbatim: Solvent Oil.",
+      "generated_dimensions": [
+        1122,
+        1402
+      ],
+      "new": "assets/img/branded-products/nexchem-solvent-oil-6d9cca670f.webp",
+      "width": 400,
+      "height": 500,
+      "bytes": 9334,
+      "sha256": "6d9cca670fa2b4f3e848d44b3096e0374cfa7befd133bbf8745618d3e59c8fe5",
+      "original_sha256": "4556076735bdd8e39606580e027900663b6d57f24bfbec014c6f08891acae1de",
+      "postprocessing": "Proportional LANCZOS fit to400x500; subpixel background-edge crop only; RGB WebP quality85 method6. No drawn or composited changes after image generation.",
+      "source": "assets/img/lubricants/solvent-oil.webp",
+      "category": "lubricant",
+      "dimensions": [
+        400,
+        500
+      ],
+      "alternatives": []
+    },
+    {
+      "slug": "white-paste",
+      "source": "assets/img/adhesives/white-paste.webp",
+      "generatedSource": "C:\\Users\\hp\\.codex\\generated_images\\01a27509-05d4-70d2-8b4d-41e89173ffc7\\exec-228eedd5-1eef-4b47-b5ab-0dc35045e429.png",
+      "prompt": "Use case: compositing. Asset type: portrait industrial product catalogue illustration. Input image 1 is the edit target: existing White Paste adhesive can with two material swatches; input image 2 is the existing approved NexChem logo, a compositing insert to reproduce faithfully. Edit the target into a clean high-quality catalogue mockup. Preserve the off-white cylindrical metal can, lid, two beige material swatches, pale blue studio background, perspective, soft lighting, proportions, and overall 4:5 portrait composition. Add a crisp realistic white front packaging label to the can, printed with the supplied full approved shield-and-wordmark logo, prominent and correctly proportioned with its black and blue colours and EXACT NEXCHEM lettering. Do not redesign the logo. Under the logo put only the exact product name 'White Paste' in clean dark type. Retain all existing product material context. No other label copy: no slogans, claims, certification marks, specifications, capacities, chemical formulas, safety symbols or fictitious business information. The logo must be large and legible at 400x500 catalogue display. Keep complete container and both swatches in frame, with restrained space around them, no crop, no distortion, no floating detached logo. Render a polished illustrative product mockup, not a claim of actual packaging. Opaque background.",
+      "output": "assets/img/branded-products/nexchem-white-paste-9d94ecd2a9.webp",
+      "width": 400,
+      "height": 500,
+      "bytes": 21226,
+      "sha256": "9d94ecd2a905bda67d527ca4d5502285d6f851a8b72859f70ebc420a1b218c98",
+      "generatedSourceWidth": 1122,
+      "generatedSourceHeight": 1402,
+      "encoding": {
+        "format": "WEBP",
+        "quality": 90,
+        "method": 6,
+        "resize": "ImageOps.pad, aspect preserved, LANCZOS"
+      },
+      "new": "assets/img/branded-products/nexchem-white-paste-9d94ecd2a9.webp",
+      "category": "adhesive",
+      "dimensions": [
+        400,
+        500
+      ],
+      "alternatives": []
+    },
+    {
+      "slug": "yellow-paste",
+      "source": "assets/img/adhesives/yellow-paste.webp",
+      "generatedSource": "C:\\Users\\hp\\.codex\\generated_images\\01a27509-05d4-70d2-8b4d-41e89173ffc7\\exec-fa8f5659-271c-43e6-ade7-fbdb1e59c010.png",
+      "prompt": "Use case: compositing. Asset type: portrait industrial product catalogue illustration. Input image 1 is the edit target: existing Yellow Paste adhesive yellow metal can beside black and cream footwear sole samples. Input image 2 is the approved NexChem logo, a compositing insert to reproduce faithfully. Edit the target into a high-quality catalogue mockup. Preserve the yellow cylindrical metal can, silver metal lid and rims, black and cream footwear sole samples, pale blue studio background, soft lighting, proportions and 4:5 portrait composition. On the can's existing white front label print the supplied full approved shield-and-wordmark logo, prominent, with its correct black and blue colours and EXACT NEXCHEM lettering. Retain the original logo geometry and do not redesign. Beneath the logo print only the exact product name 'Yellow Paste' in clean dark type. Keep both sole samples, their colours and textures, and complete container within frame. No other label copy, slogans, claims, certification marks, specifications, capacities, chemical formulas or invented information. Logo and product name must remain readable at 400x500. No floating logo, no distortion, no crop. Polished illustrative product mockup, not a claim of actual product packaging. Opaque background.",
+      "output": "assets/img/branded-products/nexchem-yellow-paste-e00875b3c1.webp",
+      "width": 400,
+      "height": 500,
+      "bytes": 20356,
+      "sha256": "e00875b3c165e7729104711f1010f60e49a1530c12ae4c41ceffa6bf5e82e0a4",
+      "generatedSourceWidth": 1122,
+      "generatedSourceHeight": 1402,
+      "encoding": {
+        "format": "WEBP",
+        "quality": 90,
+        "method": 6,
+        "resize": "ImageOps.pad, aspect preserved, LANCZOS"
+      },
+      "new": "assets/img/branded-products/nexchem-yellow-paste-e00875b3c1.webp",
+      "category": "adhesive",
+      "dimensions": [
+        400,
+        500
+      ],
+      "alternatives": []
+    },
+    {
+      "slug": "tpr-adhesive",
+      "source": "assets/img/adhesives/tpr-adhesive.webp",
+      "generatedSource": "C:\\Users\\hp\\.codex\\generated_images\\01a27509-05d4-70d2-8b4d-41e89173ffc7\\exec-2fc9525d-1710-493a-abb6-b814a4121a9c.png",
+      "prompt": "Use case: compositing. Asset type: portrait industrial product catalogue illustration. Input image 1 is the edit target: existing TPR Adhesive brushed stainless metal can with dark blue lid beside stacked dark rubber/lamination material samples; input image 2 is the approved NexChem logo to insert faithfully. Edit target into a high-quality catalogue product mockup. Preserve the steel cylindrical can, dark blue lid, stack of black and speckled rubber material samples, pale blue studio background, soft lighting, realistic brushed-metal texture, proportions and 4:5 portrait composition. Add a white printed packaging label on the front of the can carrying the supplied full approved shield-and-wordmark logo, large and legible, keeping its exact shield geometry, black lettering with blue X, blue/black shield, and EXACT NEXCHEM wordmark. Do not redesign logo. Below logo print only exact product name 'TPR Adhesive' in clean dark typography. Keep the entire container and complete existing stacked material context within frame. No extra text, no slogans, no specifications, no certification marks, no packaging capacity, no invented safety/technical claims. Label should read clearly at 400x500. No distortion, no crop, no detached floating logo. Polished illustrative catalogue mockup, not a claim of actual packaging. Opaque background.",
+      "output": "assets/img/branded-products/nexchem-tpr-adhesive-edd3e13967.webp",
+      "width": 400,
+      "height": 500,
+      "bytes": 19594,
+      "sha256": "edd3e139679b502278ee64880afb8eb414abf2815e49c3f583db49a3e8d570c4",
+      "generatedSourceWidth": 1122,
+      "generatedSourceHeight": 1402,
+      "encoding": {
+        "format": "WEBP",
+        "quality": 90,
+        "method": 6,
+        "resize": "ImageOps.pad, aspect preserved, LANCZOS"
+      },
+      "new": "assets/img/branded-products/nexchem-tpr-adhesive-edd3e13967.webp",
+      "category": "adhesive",
+      "dimensions": [
+        400,
+        500
+      ],
+      "alternatives": []
+    },
+    {
+      "slug": "premium-uv-adhesive",
+      "source": "assets/img/adhesives/premium-uv-adhesive.webp",
+      "generatedSource": "C:\\Users\\hp\\.codex\\generated_images\\01a27509-05d4-70d2-8b4d-41e89173ffc7\\exec-a612ad3e-fedd-4ac8-8021-c85088499b6f.png",
+      "prompt": "Use case: compositing. Asset type: portrait industrial product catalogue illustration. Input image 1 is the edit target: existing Premium UV Adhesive dark blue cylindrical metal can with silver lid/rims beside a white stitched hexagonal football panel sample; input image 2 is the approved NexChem logo to insert faithfully. Edit target into a high-quality catalogue product mockup. Preserve the dark blue cylindrical can, silver lid and rims, white stitched hexagonal panel, pale blue studio background, soft lighting, original material context and 4:5 portrait composition. Add a clean white front packaging label on the can, with the supplied full approved shield-and-wordmark logo printed prominently and correctly proportioned: exact original shield geometry, black lettering with blue X, blue and black shield, and EXACT NEXCHEM wordmark. Do not redesign logo. Below logo print only exact product name 'Premium UV Adhesive' in clear dark type; wrap into two lines if needed. Keep the complete can and stitched panel within frame. No other label copy, slogans, specifications, certification marks, capacities or invented performance/safety claims. Logo and product name readable at 400x500. No distortion, no crop, no detached floating logo. Polished illustrative product mockup, not a claim of actual packaging. Opaque background.",
+      "output": "assets/img/branded-products/nexchem-premium-uv-adhesive-b443fffd83.webp",
+      "width": 400,
+      "height": 500,
+      "bytes": 12958,
+      "sha256": "b443fffd8317f7c0f1b16ec57310dc06af289561d6087684ee93e9c632ad40c8",
+      "generatedSourceWidth": 1122,
+      "generatedSourceHeight": 1402,
+      "encoding": {
+        "format": "WEBP",
+        "quality": 90,
+        "method": 6,
+        "resize": "ImageOps.pad, aspect preserved, LANCZOS"
+      },
+      "new": "assets/img/branded-products/nexchem-premium-uv-adhesive-b443fffd83.webp",
+      "category": "adhesive",
+      "dimensions": [
+        400,
+        500
+      ],
+      "alternatives": [
+        "assets/img/premium-tpu-uv-adhesive-high-strength-seam-sealant-football-industrial-use.jpg",
+        "assets/img/optimized/premium-tpu-uv-adhesive-high-strength-seam-sealant-football-industrial-use-f56b7d4749.webp"
+      ]
+    },
+    {
+      "old": "assets/img/solvents/solvent-drums.webp",
+      "new": "assets/img/branded-products/nexchem-solvent-drums-5fb9989442.webp",
+      "prompt": "Use case: compositing. Asset type: website solvent catalogue illustrative packaging/detail image. Image 1 is the edit target. Image 2 is the approved logo to reproduce exactly, with its shield N emblem, dark charcoal uppercase NEXCHEM wordmark and blue X. Primary request: regenerate this as a polished premium industrial studio product image of two cobalt-blue steel solvent drums, with their existing silver bung caps and two small amber glass sample bottles with black caps in the foreground. Place a clean white rectangular label bearing the exact supplied approved NexChem logo on the front of each blue drum; add proportionate smaller white labels with the same exact approved logo to both sample bottles. Preserve the target's container shapes, proportions, materials, colours, liquid clarity and composition. Preserve the supplied logo artwork, shapes, proportions, letterforms and colours exactly: reuse it as artwork rather than designing a new logo. Keep the existing quiet pale blue-grey studio background and soft realistic shadows. Landscape composition, 4:3 aspect ratio, full objects within frame with generous clear margins; intended final size 768 by 576. Only visible text is the approved supplied logo. Avoid slogans, chemical identities, grades, percentages, capacities, certifications, hazard or safety claims, decorative text, watermarks, extra objects or people. These generic images are reused for multiple solvent entries and must not imply a specific formulation or specification.",
+      "method": "Built-in image_gen.imagegen edit with original asset and approved logo reference; proportional Lanczos downscale and WebP encoding only",
+      "logoReference": "assets/img/logo-dark.png",
+      "generatedSourcePath": "C:\\Users\\hp\\.codex\\generated_images\\01a27509-1936-7872-991e-fa3797382172\\exec-4722161a-c5b2-4f92-be8b-ecd0485f5399.png",
+      "generatedDimensions": [
+        1448,
+        1086
+      ],
+      "dimensions": [
+        768,
+        576
+      ],
+      "format": "WEBP",
+      "bytes": 35236,
+      "sha256": "5fb99894421a6789874c1a0f6c81fcdf27d8214f2fe056204bf9020d7320b86c",
+      "visualReview": "Inspected generated result: visible approved NexChem shield/wordmark; original generic container materials and colours; no product-specific claims or extra text.",
+      "source": "assets/img/solvents/solvent-drums.webp",
+      "width": 768,
+      "height": 576,
+      "category": "solvent",
+      "alternatives": [
+        "assets/img/Butyl Acetate.jpg",
+        "assets/img/optimized/butyl-acetate-f9e100fa00.webp"
+      ]
+    },
+    {
+      "old": "assets/img/solvents/solvent-bottle.webp",
+      "new": "assets/img/branded-products/nexchem-solvent-bottle-3635e51218.webp",
+      "prompt": "Use case: compositing. Asset type: website solvent catalogue illustrative packaging/detail image. Image 1 is the edit target. Image 2 is the approved logo to reproduce exactly, with its shield N emblem, dark charcoal uppercase NEXCHEM wordmark and blue X. Primary request: regenerate this as a polished premium industrial studio product image of one clear glass solvent sample bottle containing colourless liquid, with a white ribbed screw cap and a central silver-white label. Place the exact supplied approved NexChem logo centred cleanly on the existing central silver-white label, large enough to be clearly readable. Preserve the target's container shapes, proportions, materials, colours, liquid clarity and composition. Preserve the supplied logo artwork, shapes, proportions, letterforms and colours exactly: reuse it as artwork rather than designing a new logo. Keep the existing quiet pale blue-grey studio background and soft realistic shadows. Landscape composition, 4:3 aspect ratio, full objects within frame with generous clear margins; intended final size 768 by 576. Only visible text is the approved supplied logo. Avoid slogans, chemical identities, grades, percentages, capacities, certifications, hazard or safety claims, decorative text, watermarks, extra objects or people. These generic images are reused for multiple solvent entries and must not imply a specific formulation or specification.",
+      "method": "Built-in image_gen.imagegen edit with original asset and approved logo reference; proportional Lanczos downscale and WebP encoding only",
+      "logoReference": "assets/img/logo-dark.png",
+      "generatedSourcePath": "C:\\Users\\hp\\.codex\\generated_images\\01a27509-1936-7872-991e-fa3797382172\\exec-1a224b7f-dda2-4e54-b72e-67379ad6d8fc.png",
+      "generatedDimensions": [
+        1448,
+        1086
+      ],
+      "dimensions": [
+        768,
+        576
+      ],
+      "format": "WEBP",
+      "bytes": 15696,
+      "sha256": "3635e5121878500089f29e5e1eb249f899d0ede6c27a5e4e33e5ed2a95ccc545",
+      "visualReview": "Inspected generated result: visible approved NexChem shield/wordmark; original generic container materials and colours; no product-specific claims or extra text.",
+      "source": "assets/img/solvents/solvent-bottle.webp",
+      "width": 768,
+      "height": 576,
+      "category": "solvent",
+      "alternatives": []
+    },
+    {
+      "old": "assets/img/solvents/solvent-methyl-bottle.webp",
+      "new": "assets/img/branded-products/nexchem-solvent-methyl-bottle-b5a6e03382.webp",
+      "prompt": "Use case: compositing. Asset type: website solvent catalogue illustrative packaging/detail image. Image 1 is the edit target. Image 2 is the approved logo to reproduce exactly, with its shield N emblem, dark charcoal uppercase NEXCHEM wordmark and blue X. Primary request: regenerate this as a polished premium industrial studio product image of one white opaque plastic solvent sample bottle with a white ribbed screw cap, a central silver-white label and two existing navy horizontal label bands. Place the exact supplied approved NexChem logo centred on the silver-white label between the two navy bands, large enough to be clearly readable. Do not write a chemical name. Preserve the target's container shapes, proportions, materials, colours, liquid clarity and composition. Preserve the supplied logo artwork, shapes, proportions, letterforms and colours exactly: reuse it as artwork rather than designing a new logo. Keep the existing quiet pale blue-grey studio background and soft realistic shadows. Landscape composition, 4:3 aspect ratio, full objects within frame with generous clear margins; intended final size 768 by 576. Only visible text is the approved supplied logo. Avoid slogans, chemical identities, grades, percentages, capacities, certifications, hazard or safety claims, decorative text, watermarks, extra objects or people. These generic images are reused for multiple solvent entries and must not imply a specific formulation or specification.",
+      "method": "Built-in image_gen.imagegen edit with original asset and approved logo reference; proportional Lanczos downscale and WebP encoding only",
+      "logoReference": "assets/img/logo-dark.png",
+      "generatedSourcePath": "C:\\Users\\hp\\.codex\\generated_images\\01a27509-1936-7872-991e-fa3797382172\\exec-6d4ad47f-8221-4148-b6b3-385bc0f2585b.png",
+      "generatedDimensions": [
+        1448,
+        1086
+      ],
+      "dimensions": [
+        768,
+        576
+      ],
+      "format": "WEBP",
+      "bytes": 14322,
+      "sha256": "b5a6e0338274d52aa9cdf883f7133d82804b00052a2304e53d23a5313eed701f",
+      "visualReview": "Inspected generated result: visible approved NexChem shield/wordmark; original generic container materials and colours; no product-specific claims or extra text.",
+      "source": "assets/img/solvents/solvent-methyl-bottle.webp",
+      "width": 768,
+      "height": 576,
+      "category": "solvent",
+      "alternatives": []
+    },
+    {
+      "old": "assets/img/solvents/solvent-beaker.webp",
+      "new": "assets/img/branded-products/nexchem-solvent-beaker-21bfa3c334.webp",
+      "prompt": "Use case: compositing. Asset type: website solvent catalogue illustrative packaging/detail image. Image 1 is the edit target. Image 2 is the approved logo to reproduce exactly, with its shield N emblem, dark charcoal uppercase NEXCHEM wordmark and blue X. Primary request: regenerate this as a polished premium industrial studio product image of one clear glass laboratory beaker, including its pouring spout, containing colourless liquid. Attach one tasteful small white sample identification sticker to the outside front of the glass, carrying the exact supplied approved NexChem logo. The sticker is real paper on the glass, not floating text and not branding printed on the liquid. Do not add graduation numbers or product-specific claims. Preserve the target's container shapes, proportions, materials, colours, liquid clarity and composition. Preserve the supplied logo artwork, shapes, proportions, letterforms and colours exactly: reuse it as artwork rather than designing a new logo. Keep the existing quiet pale blue-grey studio background and soft realistic shadows. Landscape composition, 4:3 aspect ratio, full objects within frame with generous clear margins; intended final size 768 by 576. Only visible text is the approved supplied logo. Avoid slogans, chemical identities, grades, percentages, capacities, certifications, hazard or safety claims, decorative text, watermarks, extra objects or people. These generic images are reused for multiple solvent entries and must not imply a specific formulation or specification.",
+      "method": "Built-in image_gen.imagegen edit with original asset and approved logo reference; proportional Lanczos downscale and WebP encoding only",
+      "logoReference": "assets/img/logo-dark.png",
+      "generatedSourcePath": "C:\\Users\\hp\\.codex\\generated_images\\01a27509-1936-7872-991e-fa3797382172\\exec-eaf7e863-9c87-442a-80b5-03e18875f102.png",
+      "generatedDimensions": [
+        1448,
+        1086
+      ],
+      "dimensions": [
+        768,
+        576
+      ],
+      "format": "WEBP",
+      "bytes": 23394,
+      "sha256": "21bfa3c33424e78f6735950acd07564a34f5802d97491cc7b186348ef2961320",
+      "visualReview": "Inspected generated result: visible approved NexChem shield/wordmark; original generic container materials and colours; no product-specific claims or extra text.",
+      "source": "assets/img/solvents/solvent-beaker.webp",
+      "width": 768,
+      "height": 576,
+      "category": "solvent",
+      "alternatives": []
+    },
+    {
+      "old": "assets/img/solvents/solvent-vial.webp",
+      "new": "assets/img/branded-products/nexchem-solvent-vial-4fa09f1836.webp",
+      "prompt": "Use case: compositing. Asset type: website solvent catalogue illustrative packaging/detail image. Image 1 is the edit target. Image 2 is the approved logo to reproduce exactly, with its shield N emblem, dark charcoal uppercase NEXCHEM wordmark and blue X. Primary request: regenerate this as a polished premium industrial studio product image of one clear glass sample vial with a black ribbed screw cap, containing colourless liquid. Attach a proportionate white sample identification sticker to the outside front of the vial, with the exact supplied approved NexChem logo cleanly readable. No other text. Keep the cap black. Preserve the target's container shapes, proportions, materials, colours, liquid clarity and composition. Preserve the supplied logo artwork, shapes, proportions, letterforms and colours exactly: reuse it as artwork rather than designing a new logo. Keep the existing quiet pale blue-grey studio background and soft realistic shadows. Landscape composition, 4:3 aspect ratio, full objects within frame with generous clear margins; intended final size 768 by 576. Only visible text is the approved supplied logo. Avoid slogans, chemical identities, grades, percentages, capacities, certifications, hazard or safety claims, decorative text, watermarks, extra objects or people. These generic images are reused for multiple solvent entries and must not imply a specific formulation or specification.",
+      "method": "Built-in image_gen.imagegen edit with original asset and approved logo reference; proportional Lanczos downscale and WebP encoding only",
+      "logoReference": "assets/img/logo-dark.png",
+      "generatedSourcePath": "C:\\Users\\hp\\.codex\\generated_images\\01a27509-1936-7872-991e-fa3797382172\\exec-8655f0e3-95b2-444a-bccb-6c61509deaef.png",
+      "generatedDimensions": [
+        1448,
+        1086
+      ],
+      "dimensions": [
+        768,
+        576
+      ],
+      "format": "WEBP",
+      "bytes": 16010,
+      "sha256": "4fa09f1836ff189ec301e0436ce806a6168c05d933f6a2bdecd734f9eddea43f",
+      "visualReview": "Inspected generated result: visible approved NexChem shield/wordmark; original generic container materials and colours; no product-specific claims or extra text.",
+      "source": "assets/img/solvents/solvent-vial.webp",
+      "width": 768,
+      "height": 576,
+      "category": "solvent",
+      "alternatives": []
+    },
+    {
+      "old": "assets/img/solvents/solvent-cylinder.webp",
+      "new": "assets/img/branded-products/nexchem-solvent-cylinder-d67d873645.webp",
+      "prompt": "Use case: compositing. Asset type: website solvent catalogue illustrative packaging/detail image. Image 1 is the edit target. Image 2 is the approved logo to reproduce exactly, with its shield N emblem, dark charcoal uppercase NEXCHEM wordmark and blue X. Primary request: regenerate this as a polished premium industrial studio product image of one tall clear glass graduated laboratory cylinder with a circular foot and a pouring lip, containing colourless liquid. Attach a narrow tasteful white sample identification sticker carrying the exact supplied approved NexChem logo to the outside lower-middle front of the cylinder without obscuring most graduation marks. The exact logo may wrap with the physical curvature but must not be squeezed, stretched or redesigned. Do not add numeric specifications or new graduation values. Preserve the target's container shapes, proportions, materials, colours, liquid clarity and composition. Preserve the supplied logo artwork, shapes, proportions, letterforms and colours exactly: reuse it as artwork rather than designing a new logo. Keep the existing quiet pale blue-grey studio background and soft realistic shadows. Landscape composition, 4:3 aspect ratio, full objects within frame with generous clear margins; intended final size 768 by 576. Only visible text is the approved supplied logo. Avoid slogans, chemical identities, grades, percentages, capacities, certifications, hazard or safety claims, decorative text, watermarks, extra objects or people. These generic images are reused for multiple solvent entries and must not imply a specific formulation or specification.",
+      "method": "Built-in image_gen.imagegen edit with original asset and approved logo reference; proportional Lanczos downscale and WebP encoding only",
+      "logoReference": "assets/img/logo-dark.png",
+      "generatedSourcePath": "C:\\Users\\hp\\.codex\\generated_images\\01a27509-1936-7872-991e-fa3797382172\\exec-f33c0148-aec6-43b0-a48a-8c3db4b50bc0.png",
+      "generatedDimensions": [
+        1448,
+        1086
+      ],
+      "dimensions": [
+        768,
+        576
+      ],
+      "format": "WEBP",
+      "bytes": 14974,
+      "sha256": "d67d8736452857fae93b2aa873f7b2d91686669e1fed4e061c98cc410a96bbf4",
+      "visualReview": "Inspected generated result: visible approved NexChem shield/wordmark; original generic container materials and colours; no product-specific claims or extra text.",
+      "source": "assets/img/solvents/solvent-cylinder.webp",
+      "width": 768,
+      "height": 576,
+      "category": "solvent",
+      "alternatives": []
+    }
+  ],
+  "homepageHero": "assets/img/branded-products/nexchem-homepage-lubricant-drums-a7d3c84cad.webp",
+  "responsiveVariants": [
+    {
+      "path": "assets/img/optimized/nexchem-homepage-lubricant-drums-a7d3c84cad-w420-30fcf74ffb.webp",
+      "dimensions": [
+        420,
+        525
+      ],
+      "bytes": 22594
+    },
+    {
+      "path": "assets/img/optimized/nexchem-industrial-white-oil-2f7c7f5cd2-w148-83b3f1d974.webp",
+      "dimensions": [
+        148,
+        185
+      ],
+      "bytes": 2086
+    },
+    {
+      "path": "assets/img/optimized/nexchem-industrial-white-oil-2f7c7f5cd2-w74-9ff5dc8e06.webp",
+      "dimensions": [
+        74,
+        93
+      ],
+      "bytes": 834
+    },
+    {
+      "path": "assets/img/optimized/nexchem-premium-uv-adhesive-b443fffd83-w130-1f8cb72938.webp",
+      "dimensions": [
+        130,
+        163
+      ],
+      "bytes": 1524
+    },
+    {
+      "path": "assets/img/optimized/nexchem-premium-uv-adhesive-b443fffd83-w65-6c734e0b40.webp",
+      "dimensions": [
+        65,
+        81
+      ],
+      "bytes": 594
+    },
+    {
+      "path": "assets/img/optimized/nexchem-solvent-drums-5fb9989442-w148-992cfc2034.webp",
+      "dimensions": [
+        148,
+        111
+      ],
+      "bytes": 1776
+    },
+    {
+      "path": "assets/img/optimized/nexchem-solvent-drums-5fb9989442-w74-a07c07702e.webp",
+      "dimensions": [
+        74,
+        56
+      ],
+      "bytes": 748
+    }
+  ]
+}
